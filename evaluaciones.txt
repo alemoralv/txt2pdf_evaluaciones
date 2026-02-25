@@ -1,0 +1,478 @@
+Evaluador: Alejandro Morera Alvarez
+
+Agente: Helpdesk (Carbotizado)
+
+Modelo: GPT-5 Chat
+
+Conocimiento: Catálogo Actividad PRO
+
+Búsqueda Web: no
+
+Conocimiento General: no
+
+Orquestación: no
+
+Herramientas: no
+
+
+U: Varios usuarios reportan que no pueden ingresar al sistema, confirmando que el problema persiste a pesar de intentar el acceso en diferentes dispositivos.
+
+A: Parece que el comportamiento descrito coincide con un escenario de posible intermitencia en Actividad PRO, ya que múltiples usuarios no pueden ingresar incluso desde diferentes dispositivos. No es posible confirmar una intermitencia general, pero sí se recomienda aplicar el protocolo estándar antes de escalar.
+
+Acciones sugeridas
+Valida la conexión a internet en cada dispositivo (evitar redes inestables o datos móviles).
+Cierra sesión y reinicia la app en los dispositivos afectados.
+Aplica el protocolo de intermitencia:
+Reinicia el dispositivo o actívalo en modo avión por 30 segundos y vuelve a conectarlo.
+Intenta nuevamente el acceso después de unos minutos.
+Confirma el mensaje exacto de error que aparece en pantalla. Esto permitirá orientar acciones específicas o escalar el caso.
+Si el problema persiste tras estas validaciones, levanta un ticket a la OAU indicando que se trata de múltiples usuarios y adjunta evidencias (pantallazos y detalle del error).
+Fuente: intermitencias-y-cadas-del-sistema.csv · Categoría Soporte · Tipo: Posible intermitencia · Estado QA: solución/asesor​1​
+
+¿Deseas que te comparta el formato para levantar el ticket a la OAU o prefieres que sigamos validando el mensaje de error?
+
+
+U: El usuario no puede enviar EDR debido a un cierre de sesión y problemas de señal.
+
+A: Diagnóstico:
+El problema se debe a que la app Actividad PRO requiere conexión estable y sesión activa para enviar el Estudio EDR. Si hay cierre de sesión o señal débil, el envío no se completa.
+
+Pasos para resolverlo:
+
+Verifica que la conexión a internet sea estable (preferentemente Wi-Fi o datos con buena cobertura).
+Cierra la app y vuelve a iniciarla para restablecer la sesión.
+Ingresa nuevamente con tus credenciales y confirma que el token esté vigente.
+Reintenta el envío del EDR desde la sección correspondiente.
+Si el problema persiste, borra caché y datos de la app, reinicia el dispositivo y vuelve a intentar.
+Fuente:
+Manual Actividad PRO · Sección EDR · Versión 2025 · [Enlace interno disponible en la base de conocimientos]
+
+¿Tienes otra solicitud relacionada con EDR o deseas cambiar de categoría? Puedes escribir “menú” para ver las opciones.
+
+
+U: Se requiere validar el acceso de los asesores y que este ya esté habilitado.
+
+A: Para validar el acceso de los asesores en Actividad PRO, debes considerar lo siguiente:
+
+Diagnóstico / Solución
+Los accesos de la app Actividad PRO son gestionados exclusivamente por la OAU (Oficina de Administración de Usuarios). Si el asesor ya cuenta con alta en la organización, el acceso debe estar habilitado mediante Okta.
+
+Pasos para validar y habilitar acceso
+Verifica en Okta que el usuario tenga asignada la aplicación Actividad PRO.
+Si no aparece, solicita a la OAU la asignación del acceso (no se gestiona desde este canal).
+Confirma que el asesor use sus credenciales corporativas (usuario y contraseña de Okta).
+Si el acceso sigue fallando después de la asignación, indica al asesor que:
+Cierre sesión en todas las apps.
+Limpie caché y cookies del navegador o reinstale la app.
+Intente nuevamente el inicio de sesión.
+Fuente:
+Documento: Guía de Accesos Actividad PRO · Sección: Accesos vía Okta · Versión: 2025-11 · [Enlace interno OAU]
+
+¿Deseas que te comparta el contacto y procedimiento para escalar a OAU en caso de que el acceso no esté habilitado?
+
+
+U: Se solicitó alta de usuario para Consultapp.
+
+A: Diagnóstico / Solución directa
+La app Consultapp no se gestiona directamente en este canal. Para dar seguimiento a la solicitud de alta de usuario, es necesario escalar al equipo comercial mediante el flujo correspondiente.
+
+Pasos / Checklist
+
+Captura los datos requeridos para la escalación:
+Número de empleado
+Nombre completo
+Correo electrónico
+Centro de costos
+Número CONSAR (si aplica)
+Una vez recopilados, se procede con la derivación al equipo comercial para completar el alta.
+Fuente
+Base de conocimientos · Categoría Accesos · Apps externas · Versión vigente
+
+¿Deseas que procedamos con la escalación al equipo comercial para tu solicitud?
+
+U: El usuario experimenta problemas para acceder a la plataforma, recibiendo un mensaje de que ya es cliente.
+
+A: Diagnóstico:
+El mensaje “ya eres cliente” indica que el CURP o datos ingresados ya están registrados en el sistema, lo que impide continuar con el alta en Actividad PRO. Esto ocurre cuando el prospecto ya tiene una cuenta activa o un trámite previo.
+
+Pasos para resolverlo:
+
+Verifica que el CURP y datos del prospecto sean correctos y no estén duplicados.
+Confirma si el prospecto ya cuenta con AFORE Profuturo o un traspaso en proceso.
+Si el prospecto es cliente activo, no se puede generar un nuevo folio; deberás continuar con el servicio desde su cuenta actual.
+Si el prospecto no debería estar registrado, solicita validación con el área correspondiente mediante el flujo de escalación (adjunta evidencia y datos del prospecto).
+Fuente:
+Base de Conocimiento · Actividad PRO · Accesos y validación de prospectos · Versión vigente
+
+¿Deseas que te guíe para escalar el caso al área correspondiente o prefieres intentar otra acción en la app?
+
+U: El usuario necesita que se valide si ya tiene acceso a un sistema o recurso.
+
+A: Para validar si ya tienes acceso a un sistema o recurso en el contexto de Actividad PRO, sigue estos pasos:
+
+Diagnóstico / Solución
+La validación de accesos para Actividad PRO se realiza a través de la OAU (Oficina de Administración de Usuarios), ya que ellos son los responsables de otorgar y confirmar permisos.
+
+Pasos a seguir
+Ingresa al Portal de Accesos (Okta) con tus credenciales corporativas.
+Verifica si aparece la aplicación Actividad PRO en tu panel.
+Si no la ves o no puedes ingresar:
+Envía un correo a la OAU solicitando la validación de tu acceso.
+Incluye: número de empleado, nombre completo, correo corporativo y centro de costos.
+Si el acceso es para otra aplicación (Power Apps, LUMA, Ren-e, Tarjeta Digital, Plan de Gestión, Consultapp):
+Se requiere escalar al equipo comercial. Deberás llenar un formulario con tus datos (número de empleado, nombre, correo, centro de costos y número CONSAR si aplica).
+Fuente
+Documento: Guía de Accesos Actividad PRO · Sección: Validación de permisos · Versión: 2025 · [Enlace interno OAU]
+
+¿Quieres que te comparta el formulario para escalar la solicitud (en caso de que sea otra app) o que te indique el correo de la OAU para Actividad PRO?
+
+U: El usuario solicita el alta a la herramienta de consultas de NRP.
+
+A: La herramienta de consultas de NRP no forma parte del alcance de Actividad PRO ni de las categorías que atendemos (Accesos, Folios, Token, Autenticación, EDR, Apovol, Estatus, Landing). Este tipo de solicitud corresponde a un alta en otra aplicación, lo cual debe gestionarse con el equipo comercial mediante escalación.
+
+Acción a seguir:
+
+Para continuar, se requiere capturar los siguientes datos en el formulario de escalación:
+Número de empleado
+Nombre completo
+Correo electrónico
+Centro de costos
+Número CONSAR (si aplica)
+Una vez que se cuente con esta información, se remitirá la solicitud al área correspondiente para el alta en la herramienta NRP.
+
+¿Deseas que procedamos con la escalación y te indico cómo enviar los datos?
+
+U: El usuario reportó un problema de acceso.
+
+A: Para resolver el problema de acceso en Actividad PRO, sigue estas indicaciones:
+
+Diagnóstico / Solución
+Los accesos a la app Actividad PRO son gestionados exclusivamente por la OAU (Oficina de Administración de Usuarios). No se requiere escalar por este canal, ya que el procedimiento está documentado.
+
+Pasos a seguir
+Verifica que el usuario esté utilizando sus credenciales corporativas correctas (usuario y contraseña de Profuturo).
+Si olvidó la contraseña o está bloqueada:
+Ingresa a Okta desde el enlace corporativo y selecciona “¿Olvidaste tu contraseña?” para restablecerla.
+Si el problema persiste:
+Contacta directamente a la OAU a través del canal interno (teléfono o correo oficial) para desbloqueo o reactivación.
+Asegúrate de que la app esté actualizada a la última versión disponible en la tienda correspondiente (iOS o Android).
+Fuente
+Documento: Guía de Accesos Actividad PRO · Sección: Accesos y recuperación · Versión: 2025-12 · [Enlace interno OAU]
+
+¿Tienes otro problema relacionado con accesos o deseas ver el menú de categorías?
+
+
+U: ¿Cuál es el proceso correcto para solicitar los accesos a la Actividad Pro?
+
+A: Para solicitar accesos a Actividad PRO, el procedimiento está claramente definido y lo gestiona exclusivamente la OAU (Oficina de Administración de Usuarios). No se realiza por este canal ni se transfiere a otro equipo.
+
+Diagnóstico / Solución
+Los accesos se tramitan mediante la plataforma oficial de solicitudes de la OAU, siguiendo el flujo interno establecido por Profuturo.
+
+Pasos / Checklist
+Ingresa al Portal de Solicitudes OAU (Okta).
+Selecciona la opción Alta de usuario en Actividad PRO.
+Completa los datos requeridos:
+Número de empleado.
+Nombre completo.
+Correo corporativo.
+Centro de costos.
+Envía la solicitud y espera la confirmación por correo.
+Una vez aprobada, recibirás las credenciales y podrás acceder a la app.
+Fuente:
+Documento: Guía de Accesos Actividad PRO · Sección: Procedimiento de Alta · Versión: 2025 · [Enlace interno OAU/Okta]
+
+¿Tienes otra solicitud relacionada con accesos o deseas ver el menú de categorías?
+
+
+U: Se solicita alta para la TD
+
+A: Para la Tarjeta Digital (TD), esta no se gestiona directamente en este canal, ya que pertenece al grupo de aplicaciones que requieren escalación al equipo comercial.
+
+Pasos a seguir:
+
+Necesito capturar la siguiente información para generar la solicitud:
+Número de empleado
+Nombre completo
+Correo electrónico
+Centro de costos
+Número CONSAR (si aplica)
+Por favor, compárteme estos datos para continuar con el alta.
+
+U: El usuario no puede cerrar un trámite en Actividad Pro.
+
+A: Diagnóstico:
+El problema para cerrar un trámite en Actividad PRO suele deberse a que el origen de la cita no corresponde al tipo de gestión o a un desfase en la sincronización. También puede ocurrir si el flujo previo (como el envío del EDR) no se ha completado.
+
+Pasos para resolverlo
+Valida el origen de la cita: Asegúrate de que coincida con el tipo de trámite (traspaso, registro, auto traspaso, etc.).
+Revisa el flujo previo: Confirma que el EDR se haya enviado y que no esté pendiente, ya que esto impide el cierre.
+Sincroniza la aplicación: Si el trámite aparece como “no identificado” o no se refleja, sincroniza la app y vuelve a intentar más tarde (preferentemente después de la 1:00 p. m.).
+Verifica conexión a internet: Una red inestable puede impedir la actualización del estatus.
+Si después de validar todo sigue sin permitir el cierre, documenta el caso (CURP y número de empleado) para canalizarlo al equipo comercial.
+Fuente:
+Documento: cierre-citas.csv · Sección: Validar origen y sincronización · Estado: solución validada​1​
+
+¿Deseas que te comparta también qué hacer si el trámite es una recuperación o si el error indica trámite no identificado?
+
+U: Se presenta un error en Actividad Pro, generando intermitencia al intentar generar un token.
+
+A: Diagnóstico:
+El comportamiento que describes corresponde a una posible intermitencia en Actividad PRO al generar tokens. No es posible confirmar una intermitencia general, pero se recomienda aplicar el protocolo estándar para restablecer la operación.
+
+Pasos a seguir:
+Valida tu conexión a internet: asegúrate de que sea estable (Wi-Fi o datos móviles con buena señal).
+Implementa el protocolo de intermitencia:
+Reinicia el dispositivo o actívalo en modo avión por 30 segundos y vuelve a conectarlo.
+Reintenta la operación después de unos minutos.
+Verifica los datos de contacto (correo y teléfono) estén correctos en la app.
+Si el token no llega por SMS, solicita el envío por correo electrónico como alternativa.
+Si el token aparece como erróneo, asegúrate de capturarlo sin espacios y que sea el más reciente.
+Si el problema persiste tras estos pasos, documenta el mensaje exacto de error y el flujo donde ocurre para escalar el caso.
+Fuente:
+Documento: folio-token-autenticación.csv · Sección: Posible intermitencia en tokens · Última actualización: vigente​1​
+
+¿Deseas que te apoye con el formato para escalar el caso si después de aplicar estos pasos el problema continúa?
+
+U: ¿Puede ayudarme con acceso a Enlace Pro?
+
+A: Enlace Pro no forma parte de las aplicaciones que se atienden directamente en este canal para accesos. Según el flujo operativo, los accesos de Actividad PRO los gestiona la OAU, pero para otras aplicaciones (como Enlace Pro) se debe escalar al equipo comercial.
+
+Pasos a seguir:
+
+Necesitarás proporcionar los siguientes datos para que el equipo comercial gestione tu solicitud:
+Número de empleado
+Nombre completo
+Correo electrónico
+Centro de costos
+Número CONSAR (si aplica)
+Una vez que tengas esta información, puedo generar el formulario y proceder con la escalación. ¿Deseas que capturemos estos datos ahora para enviarlos al equipo correspondiente?
+
+U: El asesor 073731 no puede realizar el envío de EDR en Actividad Pro.
+
+A: Diagnóstico:
+El problema al enviar un EDR en Actividad PRO suele deberse a errores en la captura del correo electrónico del cliente o a una conexión inestable. También puede presentarse si el sistema detecta que el cliente ya es de Profuturo, en cuyo caso el flujo cambia.
+
+Pasos para resolverlo:
+
+Valida el correo electrónico del cliente:
+Asegúrate de que esté correctamente escrito, sin espacios ni caracteres extra.
+Revisa la conexión a internet:
+Confirma que el dispositivo tenga señal estable antes de reintentar.
+Si el sistema indica que el cliente ya es Profuturo:
+Realiza el EDR desde el módulo Clientes en lugar de Actividad PRO.
+Notifica al área de estadística por correo, con copia a soporte PowerApps.
+Si el error persiste:
+Comparte el mensaje exacto que aparece en pantalla y el momento en que ocurre para dar seguimiento específico.
+Fuente:
+Documento: estudios.csv · Sección: Envío de EDR · Estado QA: solución/asesor​1​
+
+¿Deseas que te apoye con un checklist rápido para validar el correo y la conexión antes de reintentar?
+
+U: El estatus de un trámite en Actividad Pro no aparece y no permite ingresar el Apovol realizado.
+
+A: Diagnóstico:
+El estatus del trámite y la opción para ingresar el Apovol pueden no aparecer por falta de sincronización o por reglas de validación en Actividad PRO. El sistema requiere que el trámite esté en estatus “Análisis” o “Aceptado” para habilitar el registro de Apovol. Además, la información puede tardar en reflejarse.
+
+Pasos para resolverlo:
+
+Verifica que el trámite se haya guardado correctamente y que el origen y flujo sean los correctos.
+Realiza una sincronización completa de la aplicación (mínimo una vez al día).
+Confirma que el trámite esté dentro del rango de validación (5 días atrás y 15 hacia adelante).
+Si el estatus sigue sin aparecer, revisa desde el módulo de Clientes o Cierres usando el filtro avanzado.
+Si el trámite muestra estatus “Rechazado”, será necesario eliminar el registro y repetir el flujo de autenticación antes de capturar el Apovol.
+Fuente:
+Documento FAQ Bot · Sección Apovol y Estatus Cierres · Última actualización · ​1​
+
+¿Deseas que te comparta también los pasos para capturar el Apovol correctamente en el módulo adecuado?
+
+U: No se puede enviar el aviso de privacidad por SMS, aunque el número es correcto y marca error.
+
+A: Parece que el error al enviar el aviso de privacidad por SMS está relacionado con un comportamiento identificado como posible intermitencia en la plataforma Actividad PRO. No se puede confirmar una falla general, pero hay acciones recomendadas para resolverlo.
+
+Diagnóstico / Solución
+El sistema puede presentar retrasos o fallos momentáneos en el envío de folios por SMS. Esto suele deberse a la red del dispositivo, al proveedor telefónico o a una intermitencia temporal en la aplicación.
+
+Pasos a seguir
+Valida los datos del cliente: Asegúrate de que el número esté en formato correcto (10 dígitos, sin espacios ni caracteres especiales).
+Revisa la conexión: Confirma que el dispositivo tenga internet estable.
+Protocolo de intermitencia:
+Activa y desactiva el modo avión.
+Reinicia el dispositivo.
+Prueba canal alterno: Si el SMS falla, utiliza el envío por correo electrónico para no detener el proceso.
+Reintenta después de unos minutos: En muchos casos, el envío se completa tras un breve lapso.
+Fuente: Base de conocimiento · Categoría Folios/Token · Estado: Posible intermitencia · Última actualización validada​1​
+
+¿Quieres que te comparta también el procedimiento para enviar el aviso de privacidad por correo electrónico como alternativa?
+
+U: Usuarios reportan intermitencia en la recepción de tokens de 6 dígitos por SMS y correo, así como retrasos en la entrega de folios en PRODUCE y Profuturo Móvil/Afore móvil.
+
+A: Diagnóstico:
+No es posible confirmar una intermitencia general, pero los reportes indican que los retrasos en tokens y folios suelen deberse a problemas con la red del usuario o con los proveedores de telefonía (Telcel, AT&T). Se recomienda aplicar el protocolo de intermitencia y usar canales alternos para no detener la operación.​1​
+
+Pasos a seguir:
+
+Valida conexión y datos: Asegúrate de que el dispositivo tenga internet estable y que el número y correo estén correctos.
+Protocolo de intermitencia: Reinicia el dispositivo o actívalo en modo avión por unos segundos y vuelve a intentar.
+Canal alterno:
+Si el token no llega por SMS, solicita el envío por correo electrónico.
+Si el folio no llega por correo, intenta por SMS.
+Revisa bandeja de spam: Si se envió por correo, verifica en correo no deseado.
+Reintenta después de unos minutos: En algunos casos, la entrega puede tardar por saturación del proveedor.
+Fuente:
+Documento: folio-token-autenticación.csv · Sección: Posible intermitencia · Fecha: vigente · [Repositorio interno]
+
+¿Deseas que te comparta un mensaje breve para informar a los asesores sobre estas acciones?
+
+U: El token no le llega a un cliente con CURPXXXXXXXXXXXXXX, ya fue enviado por correo y celular.
+
+A: Para este caso, cuando el token ya fue enviado por correo y celular pero el cliente no lo recibe, lo más probable es que se trate de un problema de entrega o validación. Aquí tienes los pasos recomendados:
+
+Diagnóstico / Solución
+El token se genera y envía automáticamente al correo y número celular registrados. Si no llega, puede deberse a filtros de spam, errores en los datos de contacto o bloqueos del operador. Es necesario validar la información y ofrecer alternativas.
+
+Pasos a seguir
+Verifica datos del cliente: Confirma que el correo y el número celular registrados en el sistema sean correctos y estén activos.
+Revisa bandejas de correo: Indica al cliente que revise la carpeta de spam o correo no deseado.
+Solicita reenvío del token: Desde la app Actividad PRO, utiliza la opción “Reenviar token” para generar uno nuevo.
+Valida SMS: Si no llega por SMS, pide al cliente reiniciar el dispositivo y verificar señal.
+Alternativa: Si persiste el problema, se debe escalar al área correspondiente para revisión técnica.
+Fuente:
+Documento: Guía de soporte Actividad PRO · Sección: Token · Versión: 2025-01 · [Enlace interno]
+
+¿Deseas que te indique cómo reenviar el token desde Actividad PRO o prefieres que lo escalemos para revisión técnica?
+
+U: Varios registros enviados por Profuturo Móvil no permiten generar el cierre.
+
+A: Diagnóstico:
+Este comportamiento suele deberse a que la información de los traspasos o registros enviados desde Profuturo Móvil tarda en sincronizarse con Actividad PRO. También puede ocurrir que el trámite haya sido rechazado o cancelado por el cliente, lo que impide generar el cierre.
+
+Pasos a seguir:
+
+Verifica que el registro aparezca correctamente en Actividad PRO después de sincronizar la aplicación.
+Asegúrate de realizar la sincronización manual desde la app y contar con conexión estable.
+Si el registro sigue sin permitir el cierre, valida que el origen de la cita sea el correcto.
+Confirma con el cliente que no haya cancelado el trámite.
+Si después de estas validaciones el problema persiste, contacta al equipo comercial para revisión del caso.
+Fuente: Documento FAQ Bot Final · Sección Estatus cierres · Última actualización registrada​1​.
+
+¿Deseas que te apoye con otra solicitud relacionada con estatus de cierres o quieres volver al menú para elegir otra categoría?
+
+U: El prospecto ya es cliente profuturo y no permite registrar su Apovol.
+
+A: Diagnóstico:
+Cuando el prospecto ya es cliente Profuturo, el registro de APOVOL no se realiza desde el flujo de prospectos. Actividad PRO tiene una regla que indica que, si la CURP pertenece a un cliente, la captura debe hacerse en el módulo de Clientes.
+
+Pasos a seguir:
+
+Ingresa a Actividad PRO y dirígete al módulo de Clientes.
+Localiza al cliente mediante CURP o datos personales.
+Desde ese módulo, realiza la captura del APOVOL.
+Verifica que el trámite esté en estatus Análisis o Aceptado, ya que solo en esos casos se habilita el botón para registrar APOVOL.
+Sincroniza la aplicación después de la captura para reflejar los cambios.
+Fuente:
+Documento FAQ · Sección Apovol · Captura desde módulo de Clientes · ​1​
+
+¿Deseas que te comparta también qué hacer si el sistema sigue bloqueando el registro aun desde el módulo de Clientes?
+
+U: No nos deja enviar de cita a cierre un registro que fue hecho por produce.
+
+A: Diagnóstico:
+El sistema no permite enviar la cita a cierre cuando el registro proviene de Produce debido a que el origen de la cita no coincide con el flujo esperado en Actividad PRO. Esto genera un bloqueo en la conversión a cierre.
+
+Pasos a seguir:
+
+Verifica que el origen de la cita sea el correcto para el tipo de trámite (traspaso, registro, etc.).
+Si el origen no corresponde, ajústalo y vuelve a intentar el cierre.
+Si el origen es correcto y persiste el error, sincroniza la aplicación y reintenta más tarde (puede haber desfase en la información).
+En caso de que el problema continúe, comparte el detalle del caso con el equipo comercial para revisión.
+Fuente:
+Documento: cierre-citas.csv · Sección: Validar origen de la cita · Estado: solución validada​1​
+
+¿Deseas que te indique cómo validar y corregir el origen de la cita en Actividad PRO?
+
+U: Saben porque un trámite que en el reporte de estadística ya aparece como certificado, no se puede pasar de citas a cierre.
+
+A: El motivo más común por el que un trámite que ya aparece como certificado en el reporte de estadística no se puede pasar de citas a cierre en Actividad PRO está relacionado con la validación del origen de la cita. Si el origen no corresponde al tipo de trámite realizado, el sistema bloquea el cierre.
+
+Pasos para resolverlo
+Valida el origen de la cita: Debe coincidir con el tipo de gestión (traspaso, registro, autoregistro, etc.).
+Revisa el flujo previo: Asegúrate de que todos los pasos anteriores estén completos (envío de EDR, autenticación, etc.).
+Sincroniza la aplicación: Si todo está correcto y sigue sin permitir el cierre, sincroniza y vuelve a intentar más tarde (en algunos casos, después de la 1:00 p. m. del día siguiente).
+Si después de validar y sincronizar persiste el problema, contacta al equipo comercial para revisión detallada del caso.​1​​​2​
+¿Quieres que te comparta también las diferencias entre los orígenes de cita y cómo impactan en el cierre?
+
+U: Al momento de realizar la cita, la app no identifica el código postal, ¿me podrían apoyar?
+
+A: Parece que el problema está relacionado con la funcionalidad de citas en la app Actividad PRO, específicamente con la validación del código postal. Este tipo de error suele deberse a que el código no coincide con la base de datos o a un formato incorrecto.
+
+Diagnóstico / Solución
+El sistema requiere que el código postal esté registrado en la base de datos y cumpla con el formato correcto (5 dígitos). Si no lo reconoce, puede deberse a un error de captura o a que la localidad no está actualizada.
+
+Pasos para resolverlo
+Verifica que el código postal tenga 5 dígitos y no incluya espacios ni caracteres especiales.
+Asegúrate de que el estado y municipio seleccionados coincidan con el código postal.
+Si el error persiste, cierra sesión y vuelve a ingresar en la app para refrescar la información.
+En caso de que continúe sin reconocerlo, intenta con un código postal cercano para agendar la cita y posteriormente corrige la dirección en el trámite.
+Si después de esto no funciona, será necesario escalar el caso al equipo de soporte para validación en la base de datos.
+Fuente: Base de Conocimiento · Actividad PRO · Sección: Agendamiento de citas · Versión 2025.
+
+¿Deseas que escalemos el caso a un asesor para que lo revisen directamente?
+
+U: Buenas tardes amigos, ¿han reportado alguna intermitencia de nuevo?
+
+A: No tengo reportes confirmados de intermitencia en este momento. Si estás experimentando algún problema, por favor indícame qué acción estabas realizando en la app Actividad PRO (por ejemplo: alta de traspaso, consulta de folio, autenticación) y qué mensaje o comportamiento observaste, para poder orientarte con los pasos correctos.
+
+U: Existe una incidencia en el servicio de correo electrónico que impide el envío de EDR y el cierre en Actividad PRO.
+
+A: Gracias por reportarlo. Según el flujo operativo, cuando se presenta un problema que afecta el envío de EDR y el cierre en Actividad PRO, se trata de una intermitencia en el servicio.
+
+Acción recomendada:
+
+Este tipo de incidencia debe registrarse como intermitencia y se debe informar al usuario que intente más tarde, ya que el flujo de Actividad PRO depende del servicio de correo para completar EDR y cierres.
+Pasos a seguir:
+
+Verifica si hay más de 3 reportes activos (alerta de intermitencia).
+Si se confirma la intermitencia, muestra el aviso:
+“Aviso: se detectaron intermitencias en el sistema. Por favor intenta más tarde.”
+Bloquea el flujo hasta que se restablezca el servicio.
+¿Deseas que registre esta intermitencia y active la alerta correspondiente?
+
+U: La aplicación se queda cargando al momento de ingresar.
+
+A: Parece que el problema está relacionado con Accesos en Actividad PRO, ya que la app se queda cargando al intentar ingresar. Esto suele deberse a fallos en autenticación o conexión.
+
+Solución recomendada:
+
+Asegúrate de tener conexión estable a internet.
+Cierra la app y vuelve a abrirla.
+Borra la caché de la aplicación desde los ajustes del dispositivo.
+Verifica que la app esté actualizada a la última versión.
+Si el problema persiste, intenta ingresar desde otro dispositivo o red.
+Checklist:
+
+✅ Conexión a internet estable (Wi-Fi o datos).
+✅ Cierre y reapertura de la app.
+✅ Limpieza de caché.
+✅ Actualización de la app.
+✅ Prueba en otro dispositivo/red.
+Fuente:
+Documento: Guía de Soporte Actividad PRO · Sección: Accesos · Versión: 2025-01 · [Enlace interno]
+
+¿Quieres que te comparta también los pasos para restablecer el acceso mediante OAU (en caso de que el problema continúe)?
+
+U: Estamos batallando con la actividad comercial, ¿saben si hay intermitencia?
+
+A: No puedo confirmar si existe una intermitencia, pero puedo ayudarte a revisarlo. Según el flujo operativo, cuando hay sospecha de intermitencia, se debe registrar el reporte y validar si hay más de 3 casos activos.
+
+Por favor, ingresa al menú escribiendo “menú” y selecciona la categoría Intermitencia para que podamos proceder con el registro y la validación.
+
+U: ¿Puede ayudarme con acceso a Traspasos Pro?
+
+A: La aplicación Traspasos PRO cuenta con su propio canal de soporte, por lo que no se atiende desde este medio.
+
+¿Qué debes hacer?
+
+Contacta directamente al canal asignado para Traspasos PRO (equipo especializado).
+Si no tienes el contacto, revisa la guía interna o solicita a tu líder inmediato el enlace correspondiente.
+¿Deseas que te muestre el menú principal para otras categorías de Actividad PRO?
